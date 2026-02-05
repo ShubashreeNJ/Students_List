@@ -1,0 +1,30 @@
+table,th,td{
+    border:1px solid black;
+    border-collapse:collapse;
+    width: 35%;
+    margin: 20px auto;
+    font-family: Arial, sans-serif ;
+}
+th, td {
+  border: 1px solid #333;
+  padding: 8px 10px;
+  text-align: center;
+}
+
+th {
+  background-color: whitesmoke;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+td:first-child,
+td:nth-child(2) {
+  text-align: left;
+}
+
+/* Avg row */
+tr:last-child td {
+  background-color: whitesmoke;
+  font-weight: bold;
+  text-align: center;
+}
